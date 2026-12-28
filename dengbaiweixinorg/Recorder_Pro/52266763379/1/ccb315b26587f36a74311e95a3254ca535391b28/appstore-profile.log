@@ -1,0 +1,14 @@
+签名预检等待 Apple 恢复（ENOTFOUND），2 秒后第 1 次重试
+签名预检等待 Apple 恢复（ENOTFOUND），5 秒后第 2 次重试
+签名预检等待 Apple 恢复（ENOTFOUND），10 秒后第 3 次重试
+签名预检等待 Apple 恢复（ENOTFOUND），30 秒后第 4 次重试
+签名预检等待 Apple 恢复（ENOTFOUND），60 秒后第 5 次重试
+签名预检等待 Apple 恢复（ENOTFOUND），60 秒后第 6 次重试
+Bundle ID 资源匹配：com.abulic.abuna -> 878M6L8QFU
+签名 profile 复用：bundleId=com.abulic.abuna profile=appstore-com.abulic.abuna-20261030094810365 [id=5DNW4ZKMSF] uuid=4769df38-0f76-4480-af72-c2aa2a306cce
+Bundle ID 资源匹配：com.abulic.abuna.broadcast -> PKT38RYBWB
+证书查询结果：1 个 [ 'DISTRIBUTION' ]
+签名 profile 新建：bundleId=com.abulic.abuna.broadcast profile=appstore-com.abulic.abuna.broadcast-20261228093736787 [id=R632286BCX] uuid=9163482e-3513-443b-bc82-e8b0166f44e5
+签名明细：主应用 Recorder_Pro (com.abulic.abuna) App ID 已注册，已有描述文件。能力匹配：App Groups（group.com.baiwei.shared）
+签名明细：Recorder_ProBroadcast (com.abulic.abuna.broadcast) App ID 已注册，已自动创建描述文件。能力匹配：App Groups（group.com.baiwei.shared）
+签名 bundleIds: com.abulic.abuna(appstoreconnect, uuid=4769df38-0f76-4480-af72-c2aa2a306cce), com.abulic.abuna.broadcast(appstoreconnect, uuid=9163482e-3513-443b-bc82-e8b0166f44e5)

@@ -1,0 +1,19 @@
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild -list -workspace /Users/runner/work/Recorder_Pro/Recorder_Pro/Recorder_Pro.xcworkspace
+
+Information about workspace "Recorder_Pro":
+    Schemes:
+        AliyunOSSiOS
+        AliyunOSSiOS-AliyunOSSiOS_Privacy
+        BaiweiSubscriptionKit
+        LAME-xcframework
+        Pods-Recorder_Pro
+        Pods-Recorder_Pro_Test
+        Recorder_Pro
+        Recorder_Pro_Test
+        Recorder_Pro_TestBroadcast
+        Recorder_ProBroadcast
+        UMAPM
+        UMCommon
+        UMDevice
+
