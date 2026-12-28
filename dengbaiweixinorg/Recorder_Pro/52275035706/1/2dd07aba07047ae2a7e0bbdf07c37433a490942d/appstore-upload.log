@@ -1,0 +1,13 @@
+Running altool at path '/Applications/Xcode_27.1.app/Contents/SharedFrameworks/ContentDelivery.framework/Resources/altool'...
+
+2026-12-28 10:26:12.939 ERROR: [ContentDelivery.Uploader.77C2C89400] 
+=======================================
+UPLOAD FAILED with 1 error
+=======================================
+2026-12-28 10:26:12.941 ERROR: [altool.77C2C89400] Invalid Info.plist value. The value for the key 'RPBroadcastProcessMode' in bundle Recorder_Pro.app/PlugIns/Recorder_ProBroadcast.appex is invalid. RPBroadcastProcessMode value must be 'RPBroadcastProcessModeSampleBuffer' or 'RPBroadcastProcessModeMP4Clip'. The key was not specified. (90362) n/a (ID: Q7VB6W6B57Y7IQEZBKCFENC3WQ)
+   NSUnderlyingError : A server error occurred. (-19241)
+      code : 90362
+      description : Invalid Info.plist value. The value for the key 'RPBroadcastProcessMode' in bundle Recorder_Pro.app/PlugIns/Recorder_ProBroadcast.appex is invalid. RPBroadcastProcessMode value must be 'RPBroadcastProcessModeSampleBuffer' or 'RPBroadcastProcessModeMP4Clip'. The key was not specified.
+   iris-code : 90362
+2026-12-28 10:26:12.941 ERROR: [altool.main] ExitFailure (31)
+Failed to upload package.

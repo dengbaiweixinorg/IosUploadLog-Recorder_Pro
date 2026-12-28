@@ -1,0 +1,7 @@
+Bundle ID 资源匹配：com.abulic.abuna -> 878M6L8QFU
+签名 profile 复用：bundleId=com.abulic.abuna profile=appstore-com.abulic.abuna-20261030094810365 [id=5DNW4ZKMSF] uuid=4769df38-0f76-4480-af72-c2aa2a306cce
+Bundle ID 资源匹配：com.abulic.abuna.broadcast -> PKT38RYBWB
+签名 profile 复用：bundleId=com.abulic.abuna.broadcast profile=appstore-com.abulic.abuna.broadcast-20261228093736787 [id=R632286BCX] uuid=9163482e-3513-443b-bc82-e8b0166f44e5
+签名明细：主应用 Recorder_Pro (com.abulic.abuna) App ID 已注册，已有描述文件。能力匹配：App Groups（group.com.baiwei.shared）
+签名明细：Recorder_ProBroadcast (com.abulic.abuna.broadcast) App ID 已注册，已有描述文件。能力匹配：App Groups（group.com.baiwei.shared）
+签名 bundleIds: com.abulic.abuna(appstoreconnect, uuid=4769df38-0f76-4480-af72-c2aa2a306cce), com.abulic.abuna.broadcast(appstoreconnect, uuid=9163482e-3513-443b-bc82-e8b0166f44e5)
